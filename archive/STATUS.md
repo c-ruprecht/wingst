@@ -1,1 +1,1 @@
-Letzter Archivlauf: 2026-11-30T0341Z
+Letzter Archivlauf: 2026-12-07T0346Z
